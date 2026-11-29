@@ -220,6 +220,6 @@ The design uses Clash Display for the headline and Montserrat for navigation/bod
 2. Obtain customer approval for the first case study.
 3. Capture current dashboard and approved commercial-pilot product imagery.
 4. Keep commercial/POS labels synchronized with Samhita as capabilities move from In development to Pilot, Launching, or Live.
-5. Keep [Samhita landing documentation](../../parktek-samhita/docs/lending/README.md) aligned when routes or implementation boundaries change.
+5. Keep [Samhita landing documentation](https://github.com/parktek-innovations/parktek-samhita/blob/develop/docs/lending/README.md) aligned when routes or implementation boundaries change.
 6. Configure a proxy-compatible enquiry upstream or coordinate an authenticated Kendra proxy path before production form activation.
 7. Track the Next.js upgrade from the version pinned in [package.json](../package.json). The July static-export checks do not establish the security status of a current release.

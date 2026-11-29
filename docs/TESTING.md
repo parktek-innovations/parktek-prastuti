@@ -1,6 +1,6 @@
 # Testing
 
-Cross-repo testing standard: [Samhita testing standard](../../parktek-samhita/docs/testing-standard.md).
+Cross-repo testing standard: [Samhita testing standard](https://github.com/parktek-innovations/parktek-samhita/blob/develop/docs/testing-standard.md).
 
 ## Automated verification
 

@@ -1,6 +1,6 @@
 # Website documentation
 
-Repo-local documentation covers the Next.js marketing site and Netlify lead adapter. [Samhita landing documentation](../../parktek-samhita/docs/lending/README.md) owns shared product/brand context; this repo is not an API or product-policy authority.
+Repo-local documentation covers the Next.js marketing site and Netlify lead adapter. [Samhita landing documentation](https://github.com/parktek-innovations/parktek-samhita/blob/develop/docs/lending/README.md) owns shared product/brand context; this repo is not an API or product-policy authority.
 
 ## Setup and verification
 
