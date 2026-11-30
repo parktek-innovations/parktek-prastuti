@@ -1,3 +1,5 @@
+<!-- Exclude from documentation index -->
+
 # ParkTek Prastuti Website V1 — design QA
 
 > Deprecated. Use [the website verification guide](docs/website-implementation.md#verification) instead.

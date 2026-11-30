@@ -17,7 +17,7 @@ Public ParkTek marketing site for residential access control and the phased comm
 
 ## Source of truth
 
-Shared product behavior, API contracts, models, design rules, and public-claim boundaries live in [`../parktek-samhita`](../parktek-samhita). This repository owns only the public website implementation and its local deployment notes.
+Shared product behavior, API contracts, models, design rules, and public-claim boundaries live in [Samhita](https://github.com/parktek-innovations/parktek-samhita/blob/develop/docs/START_HERE.md). This repository owns only the public website implementation and its local deployment notes.
 
 Start agent work with [`AGENTS.md`](AGENTS.md), then read [`../parktek-samhita/docs/agent-onboarding.md`](https://github.com/parktek-innovations/parktek-samhita/blob/develop/docs/agent-onboarding.md) and [`docs/website-implementation.md`](docs/website-implementation.md).
 
